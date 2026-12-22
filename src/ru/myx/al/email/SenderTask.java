@@ -9,19 +9,19 @@ import java.util.Collections;
 import java.util.Iterator;
 import java.util.StringTokenizer;
 
-import mwm.email.BodyBinary;
-import mwm.email.BodyBinaryAttachment;
-import mwm.email.BodyBinaryInline;
-import mwm.email.EmailAddress;
-import mwm.email.FieldAbstract;
-import mwm.email.FieldSimple;
-import mwm.email.InvalidFormatException;
-import mwm.email.Message;
-import mwm.email.encoder.Base64Encoder;
-import mwm.email.smtp.SMTPSender;
-import mwm.email.util.MessageCreator;
-import mwm.email.util.MessageCreatorMIME;
-import mwm.email.util.MessageCreatorRFC822;
+import ru.myx.ae3.email.BodyBinary;
+import ru.myx.ae3.email.BodyBinaryAttachment;
+import ru.myx.ae3.email.BodyBinaryInline;
+import ru.myx.ae3.email.EmailAddress;
+import ru.myx.ae3.email.FieldAbstract;
+import ru.myx.ae3.email.FieldSimple;
+import ru.myx.ae3.email.InvalidFormatException;
+import ru.myx.ae3.email.Message;
+import ru.myx.ae3.email.encoder.Base64Encoder;
+import ru.myx.ae3.email.smtp.SMTPSender;
+import ru.myx.ae3.email.util.MessageCreator;
+import ru.myx.ae3.email.util.MessageCreatorMIME;
+import ru.myx.ae3.email.util.MessageCreatorRFC822;
 import ru.myx.ae1.know.Know;
 import ru.myx.ae1.know.Server;
 import ru.myx.ae3.Engine;
@@ -361,7 +361,7 @@ final class SenderTask implements Runnable, StatusFiller {
 
 	private final ExecProcess ctx;
 
-	protected mwm.email.smtp.SMTPSender messageSender = null;
+	protected ru.myx.ae3.email.smtp.SMTPSender messageSender = null;
 
 	SenderTask(final Plugin parent, final int index) {
 
